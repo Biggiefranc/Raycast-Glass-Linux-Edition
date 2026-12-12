@@ -143,11 +143,11 @@ FinDor/
 └── README.md
 ```
 
-## Créditos
+
 
 **Concepção e direção do projeto:** Samuel França (Biggiefranc).
 
-**Assistência técnica:** ChatGPT, utilizado como apoio na implementação, integração de tecnologias, revisão de código e resolução de problemas durante o desenvolvimento.
+**Ferramentas:** ChatGPT, utilizado como apoio na implementação, integração de tecnologias, revisão de código e resolução de problemas durante o desenvolvimento.
 
 O FinDor é um projeto independente, desenvolvido de forma colaborativa com apoio de ferramentas de inteligência artificial.
 
